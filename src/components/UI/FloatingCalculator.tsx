@@ -1,7 +1,7 @@
 import { useState, useMemo } from 'react';
 import { useStore } from '../../store';
 import { motion, AnimatePresence } from 'framer-motion';
-import { X, Calculator, ArrowRight } from 'lucide-react';
+import { X, Calculator } from 'lucide-react';
 import clsx from 'clsx';
 
 export function FloatingCalculator() {

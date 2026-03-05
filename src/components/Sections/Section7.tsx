@@ -1,7 +1,7 @@
 import { useState, useMemo } from 'react';
 import { RATE_GAME_CARDS } from '../../data/content';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Target, TrendingDown, Percent } from 'lucide-react';
+import { Target, TrendingDown } from 'lucide-react';
 import clsx from 'clsx';
 
 export function Section7() {

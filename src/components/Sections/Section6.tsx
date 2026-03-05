@@ -2,7 +2,6 @@ import { useState } from 'react';
 import { RATE_GRID } from '../../data/content';
 import { motion } from 'framer-motion';
 import { Check, Info, Repeat } from 'lucide-react';
-import clsx from 'clsx';
 
 export function Section6() {
     const [flippedTiles, setFlippedTiles] = useState<Set<string>>(new Set());

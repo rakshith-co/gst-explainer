@@ -1,6 +1,6 @@
 import { useState, useMemo } from 'react';
 import { PENALTY_RULES } from '../../data/content';
-import { AlertCircle, FileText, ToggleLeft, ToggleRight, Info } from 'lucide-react';
+import { AlertCircle, FileText, ToggleLeft, ToggleRight } from 'lucide-react';
 import clsx from 'clsx';
 import { motion } from 'framer-motion';
 

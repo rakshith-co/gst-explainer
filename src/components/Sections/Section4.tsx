@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { DEEP_DIVE_CARDS } from '../../data/content';
-import { motion, AnimatePresence } from 'framer-motion';
+import { motion } from 'framer-motion';
 import { Repeat } from 'lucide-react';
 
 export function Section4() {

@@ -11,7 +11,7 @@ export function Section5() {
     const activeQuiz = DEEMED_SUPPLIER_QUIZ[currentQuiz];
     const hasAnsweredCurrent = !!quizAnswers[activeQuiz.id];
     const isCurrentCorrect = quizAnswers[activeQuiz.id] === activeQuiz.answer;
-    const isQuizComplete = Object.keys(quizAnswers).length === DEEMED_SUPPLIER_QUIZ.length;
+
 
     const handleAnswer = (option: string) => {
         if (hasAnsweredCurrent) return;

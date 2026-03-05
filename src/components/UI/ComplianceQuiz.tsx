@@ -2,7 +2,6 @@ import { useState } from 'react';
 import { useStore } from '../../store';
 import { motion, AnimatePresence } from 'framer-motion';
 import { X, Award, ChevronRight, RefreshCw } from 'lucide-react';
-import clsx from 'clsx';
 
 const QUIZ_QUESTIONS = [
     {

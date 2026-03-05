@@ -5,7 +5,7 @@ import { Check, X, ShieldAlert } from 'lucide-react';
 import clsx from 'clsx';
 
 export function Section1() {
-    const [cards, setCards] = useState(CLASSIFIER_CARDS);
+    const [cards] = useState(CLASSIFIER_CARDS);
     const [classified, setClassified] = useState<{ id: string, choice: 'oidar' | 'not_oidar' }[]>([]);
 
     // Derived state

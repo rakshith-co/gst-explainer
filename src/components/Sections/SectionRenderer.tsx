@@ -1,4 +1,3 @@
-import { useState } from 'react';
 import { useStore } from '../../store';
 import { SECTIONS } from '../../data/content';
 import { Section1 } from './Section1';
