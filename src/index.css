@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: 'BumbleSans';
+  font-weight: 400;
+  font-display: swap;
+  src: url('https://bumble.com/bumble-brand-assets/fonts/BumbleSans/BumbleSans-RegularCompact.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'BumbleSans';
+  font-weight: 500;
+  font-display: swap;
+  src: url('https://bumble.com/bumble-brand-assets/fonts/BumbleSans/BumbleSans-MediumCompact.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'BumbleSans';
+  font-weight: 600;
+  font-display: swap;
+  src: url('https://bumble.com/bumble-brand-assets/fonts/BumbleSans/BumbleSans-SemiBoldCompact.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'BumbleSans';
+  font-weight: 700;
+  font-display: swap;
+  src: url('https://bumble.com/bumble-brand-assets/fonts/BumbleSans/BumbleSans-BoldCompact.woff2') format('woff2');
+}
+
+@layer base {
+  body {
+    @apply bg-background text-textDark font-sans antialiased;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-white rounded-xl shadow-sm border border-slate-200;
+  }
+
+  .btn-primary {
+    @apply bg-primary text-white font-bold py-3 px-6 rounded-xl hover:bg-primaryHover transition-colors shadow-sm;
+  }
+
+  .btn-secondary {
+    @apply bg-white text-primary font-bold py-3 px-6 rounded-xl border-2 border-primary/20 hover:border-primary/50 transition-colors shadow-sm;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-300 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-slate-400;
+}
+
+/* Flip Card Animations */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.transform-style-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
